@@ -36,8 +36,7 @@
     purposes, such as optimization or internal bookkeeping.
 
     The second number specifies the *type*.  The type of the object determines what fields it has.  For a
-    complete list of type ID's, see `enum object_type` and `enum impl_object_type` in
-    [types.hpp](https://github.com/bitshares/bitshares-2/blob/bitshares/libraries/chain/include/graphene/chain/protocol/types.hpp).
+    complete list of type ID's, see `enum object_type` and `enum impl_object_type` in types.hpp.  
 
     The third number specifies the *instance*.  The instance of the object is different for each individual
     object.
