@@ -1,0 +1,1 @@
+[Installation](https://github.com/Cocos-BCX/cocos_mainnet/blob/master/README.md) - [FAQ](https://github.com/Cocos-BCX/cocos_mainnet/blob/master/README.md) - [API Reference](https://github.com/Cocos-BCX/cocos_mainnet/blob/master/README.md)
