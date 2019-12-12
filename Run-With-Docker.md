@@ -26,7 +26,7 @@ By default, `/mnt/witness` is going to mount as the data volume, you might cha
 
 You can automatically deploy a full node with the following command
 ```bash
-curl https://raw.githubusercontent.com/Cocos-BCX/cocos-bcx-node-bin/master/fullnode/mainnet/v1.0.8/build_chain.sh | bash
+curl https://raw.githubusercontent.com/Cocos-BCX/cocos-bcx-node-bin/master/fullnode/mainnet/v1.0.8/[build_chain.sh](https://github.com/Cocos-BCX/cocos-bcx-node-bin/blob/master/fullnode/mainnet/v1.0.8/build_chain.sh) | bash
 ```
 
 To start,stop or restart the node,you could execute follow command:
@@ -50,9 +50,9 @@ rm -rf $PREFIX/COCOS_BCX_DATABASE
 ```bash
 
 ## get genesis
-curl -fsSL "https://raw.githubusercontent.com/Cocos-BCX/cocos-bcx-node-bin/master/fullnode/mainnet/$VERSION/genesis.json" -o $PREFIX/config/genesis.json
+curl -fsSL "https://raw.githubusercontent.com/Cocos-BCX/cocos-bcx-node-bin/master/fullnode/mainnet/v1.0.8/genesis.json" -o $PREFIX/config/genesis.json
 ## get witness config
-curl -fsSL "https://raw.githubusercontent.com/Cocos-BCX/cocos-bcx-node-bin/master/fullnode/mainnet/$VERSION/config.ini" -o $PREFIX/config/config.ini
+curl -fsSL "https://raw.githubusercontent.com/Cocos-BCX/cocos-bcx-node-bin/master/fullnode/mainnet/v1.0.8/config.ini" -o $PREFIX/config/config.ini
 ```
 
 ## Start node  docker container 
@@ -94,11 +94,4 @@ If you don't need witness afterwards, you can stop the witness service using
 docker-compose stop witness
 docker-compose start witness
 ```
-#### Start the container
-```bash
-docker run -itd --restart=always \
---name witness -v $PWD/config:/root/witness/config \
--v $PWD/COCOS_BCX_DATABASE:/root/witness/COCOS_BCX_DATABASE \
--v $PWD/logs:/root/witness/logs -p 8049:8049 \
--p 8050:8050  cocosbcx/cocos-mainnet:latest
-```
+
