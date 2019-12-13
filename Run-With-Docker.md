@@ -58,7 +58,7 @@ curl -fsSL "https://raw.githubusercontent.com/Cocos-BCX/cocos-bcx-node-bin/maste
 ## Start node  docker container 
 
 ```bash
-docker pull  registry.cn-beijing.aliyuncs.com/qkyy/witness
+docker pull  cocosbcx/cocos-mainnet:latest
 docker run -itd --restart=always \
 --name witness -v $PWD/config:/root/witness/config \
 -v $PWD/COCOS_BCX_DATABASE:/root/witness/COCOS_BCX_DATABASE \
