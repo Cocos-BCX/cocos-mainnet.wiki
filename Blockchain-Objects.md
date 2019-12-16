@@ -1,8 +1,8 @@
-In contrast to most cryptocurrency wallets, the BitShares 2.0 has a different model to represent the blockchain, its transactions and accounts. This chapter wants to given an introduction to the concepts of objects as they are used by the BitShares 2.0 client. Furthermore, we will briefly introduce the API and show how to subscribe to object changes (such as new blocks or incoming deposits). Afterwards, we will show how exchange may monitor their accounts and credit incoming funds to their corresponding users.  
+In contrast to most cryptocurrency wallets, the Cocos-BCX mainnet has a different model to represent the blockchain, its transactions and accounts. This chapter wants to given an introduction to the concepts of objects as they are used by the Cocos-BCX mainnet client. Furthermore, we will briefly introduce the API and show how to subscribe to object changes (such as new blocks or incoming deposits). Afterwards, we will show how exchange may monitor their accounts and credit incoming funds to their corresponding users.  
 
 ## Objects
 
-On the BitShares blockchains there are no addresses, but objects identified by a unique id, an type and a space in the form:
+On the Cocos-BCX mainnet blockchains there are no addresses, but objects identified by a unique id, an type and a space in the form:
 
 ```
 space.type.id
@@ -28,5 +28,5 @@ Some examples:
 ## Accounts 
 
 
-The BitShares blockchain users are required to register each account with a unique username and 3 public keys on the blockchain. The blockchain assigns an incremental user id and offers to resolve the name-to-id pair. For instance 1.2.15.
+The Cocos-BCX mainnet blockchain users are required to register each account with a unique username and 3 public keys on the blockchain. The blockchain assigns an incremental user id and offers to resolve the name-to-id pair. For instance 1.2.15.
 
