@@ -1,1 +1,2 @@
-[Installation](https://github.com/Cocos-BCX/cocos_mainnet/wiki/Getting-Started) - [FAQ](https://github.com/Cocos-BCX/cocos_mainnet/wiki/FAQ) - [API](https://github.com/Cocos-BCX/cocos_mainnet/wiki/Using-the-API) - [Docker](https://github.com/Cocos-BCX/cocos-mainnet/wiki/Run-With-Docker)
+[Installation](https://github.com/Cocos-BCX/cocos_mainnet/wiki/Getting-Started) - [FAQ](https://github.com/Cocos-BCX/cocos_mainnet/wiki/FAQ) - [API](https://github.com/Cocos-BCX/cocos_mainnet/wiki/Using-the-API) - [Docker](https://github.com/Cocos-BCX/cocos-mainnet/wiki/Run-With-Docker) - [Websocket Subscriptions](https://github.com/Cocos-BCX/cocos-mainnet/wiki/Websocket-Subscriptions)
+
