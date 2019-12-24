@@ -44,12 +44,12 @@ docker restart witness
 If you have already run previous version of `witness`, make sure the old data has been purged or just backup data and then  remove it: 
 
 ```bash
-rm -rf $PREFIX/COCOS_BCX_DATABASE
+rm -rf $PREFIX
 
 or
 
 tar -cvzf data.tar.gz  $PREFIX/COCOS_BCX_DATABASE
-rm -rf $PREFIX/COCOS_BCX_DATABASE
+rm -rf $PREFIX
 
 ```
 #### Config
