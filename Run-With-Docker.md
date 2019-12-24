@@ -56,9 +56,9 @@ rm -rf $PREFIX/config
 ```bash
 
 ## get genesis
-curl -fsSL "https://raw.githubusercontent.com/Cocos-BCX/cocos-bcx-node-bin/master/fullnode/mainnet/v1.0.9/genesis.json" -o $PREFIX/config/genesis.json
+curl -fsSL "https://raw.githubusercontent.com/Cocos-BCX/cocos-bcx-node-bin/master/fullnode/mainnet/v1.0.9/config/genesis.json" -o $PREFIX/config/genesis.json
 ## get witness config
-curl -fsSL "https://raw.githubusercontent.com/Cocos-BCX/cocos-bcx-node-bin/master/fullnode/mainnet/v1.0.9/config.ini" -o $PREFIX/config/config.ini
+curl -fsSL "https://raw.githubusercontent.com/Cocos-BCX/cocos-bcx-node-bin/master/fullnode/mainnet/v1.0.9/config/config.ini" -o $PREFIX/config/config.ini
 ```
 
 ## Start node  docker container 
