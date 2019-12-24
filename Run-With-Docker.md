@@ -56,7 +56,7 @@ rm -rf $PREFIX/config
 ```bash
 
 ## get genesis and config
-##Attention:if you have add any config option in config file,just copy it back
+## Attention:if you have add any config option in config file,just copy it back
 curl -fsSL "https://raw.githubusercontent.com/Cocos-BCX/cocos-bcx-node-bin/master/fullnode/mainnet/v1.0.9/config/genesis.json" -o $PREFIX/config/genesis.json
 ## get witness config
 curl -fsSL "https://raw.githubusercontent.com/Cocos-BCX/cocos-bcx-node-bin/master/fullnode/mainnet/v1.0.9/config/config.ini" -o $PREFIX/config/config.ini
