@@ -48,7 +48,7 @@ rm -rf $PREFIX
 
 or
 
-tar -cvzf data.tar.gz  $PREFIX/COCOS_BCX_DATABASE
+tar -cvzf data.tar.gz  $PREFIX
 rm -rf $PREFIX
 
 ```
