@@ -40,7 +40,9 @@ docker restart witness
 ```
 ### Manually
 #### Data
-Warning：Make sure $PREFIX is "/mnt/witness"
+Warning：Make sure $PREFIX is "/mnt/witness".
+For some users who cannot download build.sh,should first create dir wintess/config 
+under mnt,then download config.ini and genesis.json under witness/config.
 If you have already run previous version of `witness`, make sure the old data has been purged or just backup data and then  remove it: 
 
 ```bash
