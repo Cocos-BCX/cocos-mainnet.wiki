@@ -40,7 +40,7 @@ docker restart witness
 ```
 ### Manually
 #### Data
-
+Warning：Make sure $PREFIX is "/mnt/witness"
 If you have already run previous version of `witness`, make sure the old data has been purged or just backup data and then  remove it: 
 
 ```bash
