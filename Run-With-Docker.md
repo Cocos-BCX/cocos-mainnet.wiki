@@ -26,7 +26,7 @@ By default, `/mnt/witness` is going to mount as the data volume, you might cha
 
 You can automatically deploy a full node with the following command
 ```bash
-curl https://raw.githubusercontent.com/Cocos-BCX/cocos-bcx-node-bin/master/fullnode/mainnet/v1.1.1/build_chain.sh | bash
+curl https://raw.githubusercontent.com/Cocos-BCX/cocos-bcx-node-bin/master/fullnode/mainnet/v1.1.2/build_chain.sh | bash
 ```
 
 To start,stop or restart the node,you could execute follow command:
